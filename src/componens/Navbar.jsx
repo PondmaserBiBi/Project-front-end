@@ -27,23 +27,23 @@ function Navbar() {
     };
 
     return (
-        <nav className='shadow-lg py-5 md:p-0 relative bg-white dark:bg-gray-900'>
+        <nav className='shadow-lg py-5 md:p-0 relative dark:bg-zinc-900 dark:text-white transition-all duration-500'>
             <div className='container mx-auto'>
-                <div className='md:flex md:items-center md:justify-between'>
+                <div className='flex flex-col md:flex-row md:justify-between md:items-center'>
 
-               
-                    <Link to='/' className='flex items-center text-2xl font-bold text-gray-800 dark:text-white'>
+
+                    <Link to='/' className='flex items-center text-2xl'>
                         <img src={Logo} alt='reactdev logo' />
                         Pond Dev
                     </Link>
 
-               
+
                     <FaBars
                         onClick={handletoggle}
                         className="absolute top-10 right-5 cursor-pointer md:hidden text-gray-800 dark:text-white"
                     />
 
-                    <ul className={`flex-col md:flex md:flex-row md:items-center gap-3 
+                    <ul className={`flex-col md:flex md:flex-row md:items-center 
                         ${toggle ? "flex" : "hidden"} md:flex mt-4 md:mt-0`}>
 
                         <li className="my-2 mx-3 hover:text-blue-500 text-gray-800 dark:text-gray-200">
@@ -63,22 +63,21 @@ function Navbar() {
                         </li>
 
                         {!username && (
-                            <li className="my-2 mx-3 px-4 py-1.5 rounded-xl bg-white text-gray-800 shadow-sm 
-                                border border-gray-200 hover:bg-gray-100 transition hover:text-blue-500">
-                                <Link to="/login">เข้าสู่ระบบ</Link>
+                            <li className='inline-block my-2 mx-3'>
+                                <Link className='px-4 py-2 bg-white text-gray-700 rounded-xl  hover:bg-gray-300 hover:text-blue-500 transition shadow cursor-pointer inline-block dark:bg-zinc-700 dark:text-white' to="/login">เข้าสู่ระบบ</Link>
                             </li>
                         )}
 
                         {username && (
                             <>
-                                <li className="my-2 mx-3 text-blue-500 dark:text-white font-semibold">
+                                <li className="my-2 mx-3 text-blue-500 dark:text-white font-semibold ">
                                     Hello! {username}
                                 </li>
 
                                 <li>
                                     <button
                                         onClick={logout}
-                                        className="my-2 mx-3 px-4 py-2 bg-red-600 hover:bg-red-700 text-white rounded-xl"
+                                        className="my-2 mx-3 px-4 py-2 bg-red-600 hover:bg-red-700 text-white rounded-xl "
                                     >
                                         Logout
                                     </button>

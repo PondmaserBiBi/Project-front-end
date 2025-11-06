@@ -40,7 +40,7 @@ function Register() {
                         placeholder="Username"
                         onChange={(e) => setUser(e.target.value)}
                         required
-                        className="w-full p-3 rounded-xl border dark:border-gray-700 bg-gray-50 dark:bg-gray-900"
+                        className="w-full p-3 rounded-xl border dark:border-gray-700 bg-gray-50 dark:bg-gray-900 dark:text-white"
                     />
 
                     <input
@@ -48,7 +48,7 @@ function Register() {
                         placeholder="Password"
                         onChange={(e) => setPass(e.target.value)}
                         required
-                        className="w-full p-3 rounded-xl border dark:border-gray-700 bg-gray-50 dark:bg-gray-900"
+                        className="w-full p-3 rounded-xl border dark:border-gray-700 bg-gray-50 dark:bg-gray-900 dark:text-white"
                     />
 
                     <button

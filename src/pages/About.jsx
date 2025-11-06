@@ -10,7 +10,8 @@ import CTA from '../componens/CTA'
 
 function About() {
     return (
-        <div>
+    <div>    
+        <div className='dark:bg-zinc-800 dark:text-white'>
             {/* section 1 */}
             <section className='py-30 text-center'>
                 <h3 className='text-5xl font-bold'>About React</h3>
@@ -19,7 +20,7 @@ function About() {
             </section>
 
             {/* section 2 */}
-            <section className='bg-[#61DAFB] text-center py-20'>
+            <section className='bg-[#61DAFB] text-center py-20 dark:bg-zinc-900 text-white'>
                 <h4 className='text-3xl font-bold'>What is ReactJS?</h4>
                 <p className='my-5'>ReactJS (commonly referred to as React) is an open-source JavaScript library developed by Facebook in <br />
                     2013. It’s designed for building user interfaces (UI), particularly for single-page applications (SPAs) where <br />
@@ -39,7 +40,7 @@ function About() {
 
             {/* section 4 */}
 
-            <section className='text-center'>
+            <section className='text-center '>
                 <h4 className='text-3xl font-bold mb-10'>Key Features of ReactJS</h4>
 
                 <div className='grid grid-cols-1 mx-5 sm:grid-cols-2 md:grid-cols-3 gap-4 p-10 mb-10 items-stretch'>
@@ -111,7 +112,7 @@ function About() {
 
             {/* section 5 */}
 
-            <section className='bg-[#61DAFB] text-center'>
+            <section className='bg-[#61DAFB] text-center dark:bg-zinc-900 text-white'>
             <div className='container mx-auto py-10'>
                 <h3 className='text-3xl font-bold'>Getting Started</h3>
                 <p className='my-8'>To start with React, you need Node.js installed. <br />
@@ -126,6 +127,7 @@ function About() {
             <CTA/>
 
         </div>
+    </div>
     )
 }
 

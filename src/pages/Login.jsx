@@ -29,10 +29,10 @@ function Login() {
     };
 
     return (
-        <div className="min-h-screen flex items-center justify-center bg-gray-100 dark:bg-gray-900 p-4">
+        <div className="min-h-screen flex items-center justify-center bg-gray-100 dark:bg-gray-900 p-4 dark:text-white">
             <form
                 onSubmit={handleSubmit}
-                className="bg-white dark:bg-gray-800 shadow-xl rounded-2xl p-8 w-full max-w-md"
+                className="bg-white dark:bg-gray-800 shadow-xl rounded-2xl p-8 w-full max-w-md "
             >
                 <h2 className="text-3xl font-bold text-center mb-6 text-gray-800 dark:text-white">
                     Login
@@ -44,7 +44,7 @@ function Login() {
                         placeholder="Username"
                         onChange={(e) => setUser(e.target.value)}
                         required
-                        className="w-full p-3 rounded-xl border dark:border-gray-700 bg-gray-50 dark:bg-gray-900"
+                        className="w-full p-3 rounded-xl border dark:border-gray-700 bg-gray-50 dark:bg-gray-900 dark:text-white"
                     />
 
                     <input
@@ -52,7 +52,7 @@ function Login() {
                         placeholder="Password"
                         onChange={(e) => setPass(e.target.value)}
                         required
-                        className="w-full p-3 rounded-xl border dark:border-gray-700 bg-gray-50 dark:bg-gray-900"
+                        className="w-full p-3 rounded-xl border dark:border-gray-700 bg-gray-50 dark:bg-gray-900 dark:text-white"
                     />
 
                     <button

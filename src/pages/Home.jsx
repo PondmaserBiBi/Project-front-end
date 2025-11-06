@@ -18,11 +18,10 @@ import CTA from '../componens/CTA'
 function Home() {
     return (
         <>
-
-            <div>
                 {/* section 1 */}
 
-                <section className='container mx-auto my-10'>
+            <div className='dark:bg-zinc-800 dark:text-white'>
+                <section className='container mx-auto '>
 
                     <div className='flex flex-col p-5 md:flex-row md:items-center md:justify-center'>
 
@@ -37,6 +36,7 @@ function Home() {
                     </div>
 
                 </section>
+       
 
 
                 {/* section 2 */}
@@ -55,7 +55,7 @@ function Home() {
 
                 {/* section 3 */}
 
-                <section className='bg-[#61DAFB]'>
+                <section className='bg-[#61DAFB] dark:bg-zinc-900 dark:text-white'>
                     <div className='container mx-auto text-center py-10'>
 
                         <h3 className='text-4xl font-bold'>Create user interfaces from components</h3>
@@ -74,7 +74,7 @@ function Home() {
 
                     <div className='grid grid-cols-1 mx-5 sm:grid-cols-2 md:grid-cols-3 my-10 gap-4 p-10 items-stretch'>
 
-                        <div className=' border-5 border-[#61DAFB] rounded-3xl p-3'>
+                        <div className=' border-5 border-[#61DAFB] rounded-3xl p-3 '>
                             <img className='mx-auto' src={home01} alt="" />
                             <h6 className='text-xl font-bold my-3'>Component-Based Architecture</h6>
                             <p>ReactJS uses a component-based <br />
@@ -147,7 +147,7 @@ function Home() {
 
                 {/* section 5 */}
 
-                <section className='bg-[#61DAFB] py-20'>
+                <section className='bg-[#61DAFB] py-20 dark:bg-zinc-900 dark:text-white'>
                     <div className='container mx-auto text-center'>
                         <h3 className='text-3xl font-bold'>Use the best from every platform</h3>
                         <p className='mt-5'>People love web and native apps for different reasons. React lets you build both web apps and <br />
@@ -159,8 +159,9 @@ function Home() {
                 {/* Section 6 */}
 
                 <CTA />
-
             </div>
+
+    
         </>
     )
 }

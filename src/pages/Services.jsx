@@ -2,14 +2,14 @@ import React from 'react'
 
 function Services() {
     return (
-        <div>
+        <div className='dark:bg-zinc-800 dark:text-white'>
 
             <section className='container mx-auto py-20 '>
 
                 <h1 className='text-5xl font-bold my-5'>React Services</h1>
 
 
-                <div className='bg-[#DFF2FE] rounded-2xl p-5 mb-10'>
+                <div className='bg-[#DFF2FE] rounded-2xl p-5 mb-10 dark:bg-zinc-700 dark:text-white'>
                     <h6 className='text-xl font-bold'>1. Custom Website Development</h6>
                     <ul className='list-disc mt-5 ml-5'>
                         <li>What It Involves: Build fully custom, responsive websites using ReactJS for businesses, startups, or individuals.</li>
@@ -23,7 +23,7 @@ function Services() {
                     </ul>
                 </div>
 
-                <div className='bg-[#DFF2FE] rounded-2xl p-5 mb-10'>
+                <div className='bg-[#DFF2FE] rounded-2xl p-5 mb-10 dark:bg-zinc-700 dark:text-white'>
                     <h6 className='text-xl font-bold'>2. Front-End Development for Existing Projects</h6>
                     <ul className='list-disc mt-5 ml-5'>
                         <li>What It Involves: Integrate ReactJS into existing websites or applications to enhance the front-end experience.</li>
@@ -37,7 +37,7 @@ function Services() {
                     </ul>
                 </div>
 
-                <div className='bg-[#DFF2FE] rounded-2xl p-5 mb-10'>
+                <div className='bg-[#DFF2FE] rounded-2xl p-5 mb-10 dark:bg-zinc-700 dark:text-white'>
                     <h6 className='text-xl font-bold'>3. Single-Page Application (SPA) Development</h6>
                     <ul className='list-disc mt-5 ml-5'>
                         <li>What It Involves: Develop SPAs that load quickly and provide a seamless user experience without full page reloads.</li>
@@ -51,7 +51,7 @@ function Services() {
                     </ul>
                 </div>
 
-                <div className='bg-[#DFF2FE] rounded-2xl p-5 mb-10'>
+                <div className='bg-[#DFF2FE] rounded-2xl p-5 mb-10 dark:bg-zinc-700 dark:text-white'>
                     <h6 className='text-xl font-bold'>4. UI/UX Design and Implementation</h6>
                     <ul className='list-disc mt-5 ml-5'>
                         <li>What It Involves: Turn design mockups (e.g., from Figma or Adobe XD) into functional React components.</li>
@@ -65,7 +65,7 @@ function Services() {
                     </ul>
                 </div>
 
-                <div className='bg-[#DFF2FE] rounded-2xl p-5 mb-10'>
+                <div className='bg-[#DFF2FE] rounded-2xl p-5 mb-10 dark:bg-zinc-700 dark:text-white'>
                     <h6 className='text-xl font-bold'>5. API Integration and Data Management</h6>
                     <ul className='list-disc mt-5 ml-5'>
                         <li>What It Involves: Connect React applications to APIs for dynamic content and functionality.</li>
@@ -79,7 +79,7 @@ function Services() {
                     </ul>
                 </div>
 
-                <div className='bg-[#DFF2FE] rounded-2xl p-5 mb-5'>
+                <div className='bg-[#DFF2FE] rounded-2xl p-5 mb-5 dark:bg-zinc-700 dark:text-white'>
                     <h6 className='text-xl font-bold'>6. Maintenance and Optimization</h6>
                     <ul className='list-disc mt-5 ml-5'>
                         <li>What It Involves: Provide ongoing support, bug fixes, and performance improvements for React-based projects.</li>
