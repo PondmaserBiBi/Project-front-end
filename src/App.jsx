@@ -21,7 +21,7 @@ import Register from './pages/Register'
 function App() {
 
   return (
-    <>
+    <div className='flex flex-col h-screen'>
       <Navbar />
       <Routes>
         <Route path='/' element={<Home />} />
@@ -38,7 +38,7 @@ function App() {
       <Footer />
 
 
-    </>
+    </div>
   )
 }
 

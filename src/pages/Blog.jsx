@@ -54,7 +54,7 @@ function Blog() {
 
     return (
 
-        <section className='dark:bg-zinc-700 dark:text-white'>
+        <section className='dark:bg-zinc-800 dark:text-white'>
 
             <div className='container mx-auto py-10'>
                 <h2 className='text-4xl font-bold'>Blog</h2>

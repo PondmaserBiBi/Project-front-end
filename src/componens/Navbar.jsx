@@ -70,14 +70,14 @@ function Navbar() {
 
                         {username && (
                             <>
-                                <li className="my-2 mx-3 text-blue-500 dark:text-white font-semibold ">
+                                <li className="my-2 mx-3 text-blue-500 dark:text-blue-500 font-semibold ">
                                     Hello! {username}
                                 </li>
 
                                 <li>
                                     <button
                                         onClick={logout}
-                                        className="my-2 mx-3 px-4 py-2 bg-red-600 hover:bg-red-700 text-white rounded-xl "
+                                        className="my-2 mx-3 px-4 py-2 bg-red-600 hover:bg-red-700 text-white rounded-xl cursor-pointer "
                                     >
                                         Logout
                                     </button>
